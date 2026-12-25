@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-24T08:00:11Z",
+  "last_updated": "2026-12-25T08:18:46Z",
   "files": {
     "cty.plist": {
-      "size": 13346851,
+      "size": 13368275,
       "source": "https://www.country-files.com/cty/cty.plist",
       "description": "Country data in XML plist format"
     },
     "cty.dat": {
-      "size": 344770,
+      "size": 345432,
       "source": "https://www.country-files.com/bigcty/cty.dat",
       "description": "Extended country data in DAT format"
     }
